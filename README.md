@@ -38,3 +38,73 @@ This project is built using:
 ---
 
 # 📂 Project Structure
+
+GEN-Z/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│ ├── images/
+│ ├── icons/
+│
+└── README.md
+
+---
+
+# 🚀 Getting Started
+
+Follow these steps to run the project locally:
+
+## 1️⃣ Clone Repository
+
+
+git clone https://github.com/Dharmi-456-design/GEN-Z.git
+
+in your browser.
+
+---
+
+# 📱 Responsive Design
+
+The website is fully responsive and works smoothly on:
+
+- 💻 Desktop  
+- 📱 Mobile  
+- 📲 Tablet  
+
+---
+
+# 🎯 Project Purpose
+
+This project was created to:
+
+- Practice modern web design  
+- Improve frontend development skills  
+- Learn responsive UI techniques  
+- Build portfolio-level projects  
+
+---
+
+# 🌟 Key Highlights
+
+⭐ Clean UI Layout  
+⭐ Modern Gen-Z Aesthetic  
+⭐ Easy Navigation  
+⭐ Lightweight Design  
+⭐ Beginner-Friendly Code  
+
+---
+
+---
+
+# 🔮 Future Improvements
+
+- Add animations  
+- Improve UI transitions  
+- Add dark mode  
+- Add more interactive sections  
+- Optimize performance  
+
+---
